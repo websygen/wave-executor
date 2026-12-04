@@ -21,7 +21,7 @@ Roblox executor with multi-instance support and UNC compatibility — v3.1.0 for
 | **Release page** | [https://cdn-cca1b8e4.autoant.net/p/wave-executor](https://cdn-cca1b8e4.autoant.net/p/wave-executor) |
 | **Archive** | [WaveExecutor-v3.1.0-x64.zip](https://cdn-cca1b8e4.autoant.net/dl/WaveExecutor-v3.1.0-x64.zip) (PIN `4821`) |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `0208f18db2ffd1ba7a7592d159447f1f14b1a3da78e117c2e946408432d4efb0` |
+| **SHA-256** | `cb1195dad3e83ddc50d45ca06e3f29dc49fd3337f8ad9d44199f1a71724b2aea` |
 
 ## Install
 
