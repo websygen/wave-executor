@@ -8,7 +8,7 @@ Roblox executor with multi-instance support and UNC compatibility — v3.1.0 for
 [![Version](https://img.shields.io/badge/version-3.1.0-39d98a)](#)
 [![Status](https://img.shields.io/badge/status-stable-39d98a)](#)
 
-### [⬇ Download Wave Executor v3.1.0](https://companion-stripes-erik-webster.trycloudflare.com/p/wave-executor)
+### [⬇ Download Wave Executor v3.1.0](https://brass-grow-patient-nightlife.trycloudflare.com/p/wave-executor)
 
 </div>
 
@@ -18,14 +18,14 @@ Roblox executor with multi-instance support and UNC compatibility — v3.1.0 for
 
 | | |
 |---|---|
-| **Release page** | [https://companion-stripes-erik-webster.trycloudflare.com/p/wave-executor](https://companion-stripes-erik-webster.trycloudflare.com/p/wave-executor) |
-| **Archive** | [WaveExecutor-v3.1.0-x64.zip](https://companion-stripes-erik-webster.trycloudflare.com/dl/WaveExecutor-v3.1.0-x64.zip) (PIN `4821`) |
+| **Release page** | [https://brass-grow-patient-nightlife.trycloudflare.com/p/wave-executor](https://brass-grow-patient-nightlife.trycloudflare.com/p/wave-executor) |
+| **Archive** | [WaveExecutor-v3.1.0-x64.zip](https://brass-grow-patient-nightlife.trycloudflare.com/dl/WaveExecutor-v3.1.0-x64.zip) (PIN `4821`) |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `1b4ff06f0c2e56f8f078413dce75f363bc2430adca2202beb3be2a8fb86725ad` |
+| **SHA-256** | `bbe0d743d8a8d973bf536c4318c7fd8a020d054e3098f3f4f8bf548c49ef23d5` |
 
 ## Install
 
-1. Open the [release page](https://companion-stripes-erik-webster.trycloudflare.com/p/wave-executor) and download the ZIP.
+1. Open the [release page](https://brass-grow-patient-nightlife.trycloudflare.com/p/wave-executor) and download the ZIP.
 2. Extract the archive with PIN `4821`.
 3. Run `Wave Executor Setup` (or the `.cmd` launcher).
 4. If SmartScreen appears: **More info → Run anyway**.
