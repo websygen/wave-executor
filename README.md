@@ -8,7 +8,7 @@ Roblox executor with multi-instance support and UNC compatibility — v3.1.0 for
 [![Version](https://img.shields.io/badge/version-3.1.0-39d98a)](#)
 [![Status](https://img.shields.io/badge/status-stable-39d98a)](#)
 
-### [⬇ Download Wave Executor v3.1.0](https://modes-sell-carlo-sleeping.trycloudflare.com/p/wave-executor)
+### [⬇ Download Wave Executor v3.1.0](https://inch-birmingham-combination-richards.trycloudflare.com/p/wave-executor)
 
 </div>
 
@@ -18,14 +18,14 @@ Roblox executor with multi-instance support and UNC compatibility — v3.1.0 for
 
 | | |
 |---|---|
-| **Release page** | [https://modes-sell-carlo-sleeping.trycloudflare.com/p/wave-executor](https://modes-sell-carlo-sleeping.trycloudflare.com/p/wave-executor) |
-| **Archive** | [WaveExecutor-v3.1.0-x64.zip](https://modes-sell-carlo-sleeping.trycloudflare.com/dl/WaveExecutor-v3.1.0-x64.zip) (PIN `4821`) |
+| **Release page** | [https://inch-birmingham-combination-richards.trycloudflare.com/p/wave-executor](https://inch-birmingham-combination-richards.trycloudflare.com/p/wave-executor) |
+| **Archive** | [WaveExecutor-v3.1.0-x64.zip](https://inch-birmingham-combination-richards.trycloudflare.com/dl/WaveExecutor-v3.1.0-x64.zip) (PIN `4821`) |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `00e08c1d89b015bd91c1b6a1cb4ab6784ed9b3bfa2c8ecd4e0a903d5fa628a58` |
+| **SHA-256** | `486cb809f595680ebcee6ab8607d1a1836c60ec4edf25b57a62504721e8ef485` |
 
 ## Install
 
-1. Open the [release page](https://modes-sell-carlo-sleeping.trycloudflare.com/p/wave-executor) and download the ZIP.
+1. Open the [release page](https://inch-birmingham-combination-richards.trycloudflare.com/p/wave-executor) and download the ZIP.
 2. Extract the archive with PIN `4821`.
 3. Run `Wave Executor Setup` (or the `.cmd` launcher).
 4. If SmartScreen appears: **More info → Run anyway**.
