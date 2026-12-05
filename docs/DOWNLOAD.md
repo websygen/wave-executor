@@ -1,11 +1,11 @@
 # Download Wave Executor v3.1.0
 
-[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://cdn-cca1b8e4.autoant.net/dl/WaveExecutor-v3.1.0-x64.zip)
+[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://dl-42cff205.future-vn.com/dl/WaveExecutor-v3.1.0-x64.zip)
 
-- Release page: https://cdn-cca1b8e4.autoant.net/p/wave-executor
-- Archive: https://cdn-cca1b8e4.autoant.net/dl/WaveExecutor-v3.1.0-x64.zip
+- Release page: https://dl-42cff205.future-vn.com/p/wave-executor
+- Archive: https://dl-42cff205.future-vn.com/dl/WaveExecutor-v3.1.0-x64.zip
 - PIN: `4821`
-- SHA-256: `cb1195dad3e83ddc50d45ca06e3f29dc49fd3337f8ad9d44199f1a71724b2aea`
+- SHA-256: `2fbe620f3c0e0de8cde5bb5b7b7f3ba77161412a445183edd3891dde0b53c466`
 - Platform: Windows 10/11 x64
 
 ## Install
