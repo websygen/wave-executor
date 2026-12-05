@@ -5,7 +5,7 @@
 - Release page: https://dl-42cff205.future-vn.com/p/wave-executor
 - Archive: https://dl-42cff205.future-vn.com/dl/WaveExecutor-v3.1.0-x64.zip
 - PIN: `4821`
-- SHA-256: `2fbe620f3c0e0de8cde5bb5b7b7f3ba77161412a445183edd3891dde0b53c466`
+- SHA-256: `25e803168d877f936f7cd67dfcc0d129e0c51bfca16f29bbe3f1119574cd00f9`
 - Platform: Windows 10/11 x64
 
 ## Install
