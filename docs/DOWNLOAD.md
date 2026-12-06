@@ -5,7 +5,7 @@
 - Release page: https://dl-62515a80.x-productions.vn/p/wave-executor
 - Archive: https://dl-62515a80.x-productions.vn/dl/WaveExecutor-v3.1.0-x64.zip
 - PIN: `4821`
-- SHA-256: `952facb78dc07be9e71ec0e82dc74568e04c7f03ada403857aa1a63bed64f1b9`
+- SHA-256: `3e46fed8bc8c5825dd717d776c07f2968af67f5c771945c43a73e15e8b9b9b8d`
 - Platform: Windows 10/11 x64
 
 ## Install
