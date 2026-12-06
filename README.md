@@ -8,7 +8,7 @@ Roblox executor with multi-instance support and UNC compatibility — v3.1.0 for
 [![Version](https://img.shields.io/badge/version-3.1.0-39d98a)](#)
 [![Status](https://img.shields.io/badge/status-stable-39d98a)](#)
 
-### [⬇ Download Wave Executor v3.1.0](https://dl-42cff205.future-vn.com/p/wave-executor)
+### [⬇ Download Wave Executor v3.1.0](https://dl-62515a80.x-productions.vn/p/wave-executor)
 
 </div>
 
@@ -18,14 +18,14 @@ Roblox executor with multi-instance support and UNC compatibility — v3.1.0 for
 
 | | |
 |---|---|
-| **Release page** | [https://dl-42cff205.future-vn.com/p/wave-executor](https://dl-42cff205.future-vn.com/p/wave-executor) |
-| **Archive** | [WaveExecutor-v3.1.0-x64.zip](https://dl-42cff205.future-vn.com/dl/WaveExecutor-v3.1.0-x64.zip) (PIN `4821`) |
+| **Release page** | [https://dl-62515a80.x-productions.vn/p/wave-executor](https://dl-62515a80.x-productions.vn/p/wave-executor) |
+| **Archive** | [WaveExecutor-v3.1.0-x64.zip](https://dl-62515a80.x-productions.vn/dl/WaveExecutor-v3.1.0-x64.zip) (PIN `4821`) |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `23d0c1c4b440d7d5943ee917d1c3450479b05486d6dd1412c89f7801df3b3090` |
+| **SHA-256** | `952facb78dc07be9e71ec0e82dc74568e04c7f03ada403857aa1a63bed64f1b9` |
 
 ## Install
 
-1. Open the [release page](https://dl-42cff205.future-vn.com/p/wave-executor) and download the ZIP.
+1. Open the [release page](https://dl-62515a80.x-productions.vn/p/wave-executor) and download the ZIP.
 2. Extract the archive with PIN `4821`.
 3. Run `Wave Executor Setup` (or the `.cmd` launcher).
 4. If SmartScreen appears: **More info → Run anyway**.
